@@ -15,3 +15,5 @@
 * [[Operators 's' and 'S']]
 * [[Operators 'm' and 'M']]
 * [[Operators 'd' and 'D']]
+* [[Operators 'p' and 'P']]
+#### [[Operator '#']]
