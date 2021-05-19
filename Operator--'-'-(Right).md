@@ -1,4 +1,4 @@
-# Operator > (Right)
+# Operator '>' (Right)
 Category: **Flow control**
 ## Unaltered usage
 Move the pointer to the right. If the ring did not change, set the direction to clockwise.
