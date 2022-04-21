@@ -2,7 +2,7 @@
 ## Program space
 A program in Rings consits of a 2d space divided into rings. The amount of rings can be infinite, although it is restricted to the starting amount.
 
-A cell in a ring is called a **bead**. A bead can hold a single char value (-128 to 127).
+A cell in a ring is called a **bead**. A bead can hold a single signed char value (-128 to 127).
 
 All the instructions are writen in the program space. An operator is represented by a corresponding char value.
 ## Relative Positions
